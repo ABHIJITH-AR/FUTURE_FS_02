@@ -38,7 +38,7 @@ Smart CRM is a high-performance, full-stack, secure Customer Relationship Manage
 ## 📂 Project Structure
 
 ```bash
-Smart CRM
+Smart CRM/
 ├── package.json         # Full-stack dependencies and build/dev runner scripts
 ├── vite.config.js       # Vite configuration serving SPA assets with path aliases
 ├── server.js            # Node Express server coordinating API endpoints & AI integrations
